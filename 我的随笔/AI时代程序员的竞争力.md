@@ -1,5 +1,5 @@
 ---
-nav: Essays
+nav: essays
 ---
 
 ### AI时代程序员的竞争力
