@@ -1,5 +1,6 @@
 ---
 nav: essays
+navTitle: 我的随笔
 ---
 
 ### AI时代程序员的竞争力
