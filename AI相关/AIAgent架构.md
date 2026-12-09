@@ -1,3 +1,8 @@
+---
+nav: ai
+navTitle: AI相关
+---
+
 ![https://saber2pr.top/MyWeb/resource/image/agent-v3.drawio.svg](https://saber2pr.top/MyWeb/resource/image/agent-v3.drawio.svg)
 
 相关技术：
