@@ -24,5 +24,15 @@
       "name": "TodoList工具",
       "href": "https://saber2pr.top/todolist-pro/"
     }
+  ],
+  "订阅": [
+    {
+      "name": "RSS 订阅（feed.xml）",
+      "href": "https://saber2pr.top/zh/feed.xml"
+    },
+    {
+      "name": "RSS 订阅（rss.xml）",
+      "href": "https://saber2pr.top/zh/rss.xml"
+    }
   ]
 }
