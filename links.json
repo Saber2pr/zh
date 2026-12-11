@@ -27,11 +27,7 @@
   ],
   "订阅": [
     {
-      "name": "RSS 订阅（feed.xml）",
-      "href": "https://saber2pr.top/zh/feed.xml"
-    },
-    {
-      "name": "RSS 订阅（rss.xml）",
+      "name": "RSS 订阅",
       "href": "https://saber2pr.top/zh/rss.xml"
     }
   ]
