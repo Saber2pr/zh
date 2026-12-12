@@ -1,6 +1,7 @@
 ---
 nav: essays
 navTitle: 我的随笔
+order: 10
 ---
 
 ### AI时代，真正稀缺的是亲手沉淀的认知

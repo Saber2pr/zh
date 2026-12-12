@@ -1,6 +1,7 @@
 ---
 nav: ai
 navTitle: AI相关
+order: 30
 ---
 
 ### Agent流水线的设计理念：无人值守与知识飞轮
