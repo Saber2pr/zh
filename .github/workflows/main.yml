@@ -25,3 +25,5 @@ jobs:
           iconUrl: //saber2pr.top/MyWeb/resource/image/saber2pr-top.ico
           i18nConfig: '[{"name":"中文","key":"/zh"},{"name":"English","key":"/"}]'
           buttomlinksUri: https://saber2pr.top/zh/links.json?ts=1301
+          headHtml: |
+            <meta name="indi-site-verification" content="73b4945db1e473fb89f5ddbadd35d0d6">
