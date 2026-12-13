@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4.1.1
         with:
           fetch-depth: 0 # 拉取完整历史
-      - uses: Saber2pr/wiki-builder@v0.0.114
+      - uses: Saber2pr/wiki-builder@v0.0.115
         with:
           cname: saber2pr.top
           ignoreCnameFile: true
@@ -27,3 +27,6 @@ jobs:
           buttomlinksUri: https://saber2pr.top/zh/links.json?ts=1301
           headHtml: |
             <meta name="indi-site-verification" content="73b4945db1e473fb89f5ddbadd35d0d6">
+          giscusConfig: |
+            {"repo":"Saber2pr/zh","repoId":"R_kgDOLX-bCA","category":"Announcements","categoryId":"DIC_kwDOLX-bCM4DNWZb","mapping":"pathname","strict":"0","reactionsEnabled":"1","emitMetadata":"0","inputPosition":"bottom","theme":"preferred_color_scheme","lang":"zh-CN","loading":"lazy"}
+
