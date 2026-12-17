@@ -29,4 +29,5 @@ jobs:
             <meta name="indi-site-verification" content="73b4945db1e473fb89f5ddbadd35d0d6">
           giscusConfig: |
             {"repo":"Saber2pr/zh","repoId":"R_kgDOLX-bCA","category":"Announcements","categoryId":"DIC_kwDOLX-bCM4DNWZb","mapping":"pathname","strict":"0","reactionsEnabled":"1","emitMetadata":"0","inputPosition":"bottom","theme":"preferred_color_scheme","lang":"zh-CN","loading":"lazy"}
+          showRecentList: true
 
