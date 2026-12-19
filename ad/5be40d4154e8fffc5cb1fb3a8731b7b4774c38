@@ -1,0 +1,29 @@
+.github/workflows/cloudflare-cache.yml
+  s_1cae13d6ddc4e7::t_fdd9d883a44033 5,7,20,29,32
+.github/workflows/test-pages-cache.yml
+  s_1cae13d6ddc4e7::t_fdd9d883a44033 20
+.github/scripts/cloudflare-after-pages.mjs
+  s_1cae13d6ddc4e7::t_fdd9d883a44033 61-66
+.github/scripts/wait-for-pages.test.mjs
+  s_1cae13d6ddc4e7::t_d842a7f50dd102 1-52
+.github/scripts/wait-for-pages.mjs
+  s_1cae13d6ddc4e7::t_fdd9d883a44033 1-49
+.github/CLOUDFLARE_CACHE.md
+  s_1cae13d6ddc4e7::t_9a40bdb72c1ded 3,8,13,29-30,35,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ad5be40d4154e8fffc5cb1fb3a8731b7b4774c38",
+  "prompts": {},
+  "sessions": {
+    "s_1cae13d6ddc4e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2356e-9ca5-7732-9d4e-c339be8d2c8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "muhai <muhai.li@tuya.com>"
+    }
+  }
+}
