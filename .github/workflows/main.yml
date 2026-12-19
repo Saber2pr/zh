@@ -6,6 +6,10 @@ on:
     branches:
       - master
 
+permissions:
+  contents: write
+  actions: read
+
 # Avoid an older build force-pushing gh-pages after a newer source build.
 concurrency:
   group: wiki-builder-deploy
@@ -14,13 +18,17 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4.1.1
         with:
           fetch-depth: 0 # 拉取完整历史
-      - uses: Saber2pr/wiki-builder@v0.0.126
+      - uses: Saber2pr/wiki-builder@v0.0.127
         with:
           cname: saber2pr.top
+          cloudflarePurge: true
+          cloudflareZoneId: ${{ secrets.CF_ZONE_ID }}
+          cloudflareApiToken: ${{ secrets.CF_API_TOKEN }}
           ignoreCnameFile: true
           basename: /zh
           gaId: G-6CLMYWGQBH
@@ -31,7 +39,6 @@ jobs:
           i18nConfig: '[{"name":"中文","key":"/zh"},{"name":"English","key":"/"}]'
           buttomlinksUri: https://saber2pr.top/zh/links.json?ts=1301
           headHtml: |
-            <meta name="wiki-deployment" content="${{ github.repository }}:${{ github.sha }}:${{ github.run_id }}:${{ github.run_attempt }}">
             <meta name="indi-site-verification" content="73b4945db1e473fb89f5ddbadd35d0d6">
           giscusConfig: |
             {"repo":"Saber2pr/zh","repoId":"R_kgDOLX-bCA","category":"Announcements","categoryId":"DIC_kwDOLX-bCM4DNWZb","mapping":"pathname","strict":"0","reactionsEnabled":"1","emitMetadata":"0","inputPosition":"bottom","theme":"preferred_color_scheme","lang":"zh-CN","loading":"lazy"}
