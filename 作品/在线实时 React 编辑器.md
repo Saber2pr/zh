@@ -2,6 +2,7 @@
 nav: works
 navTitle: 作品
 order: 35
+rss: false
 ---
 
 ### 在线实时 React 编辑器
