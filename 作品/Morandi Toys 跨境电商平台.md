@@ -7,7 +7,7 @@ rss: false
 
 ### Morandi Toys 跨境电商平台
 
-![Morandi Toys 跨境电商平台](https://saber2pr.top/blog-assets/2026/12/works/morandi.png?v=1)
+![Morandi Toys 跨境电商平台](https://saber2pr.top/blog-assets/2026/12/works/morandi.png.webp?v=1)
 
 Morandi Toys 是一个面向海外用户的毛绒玩具商城。商品来自国内上架的毛绒玩具，网站负责产品展示、分类浏览、详情说明和购买入口，并通过 PayPal 收款。
 

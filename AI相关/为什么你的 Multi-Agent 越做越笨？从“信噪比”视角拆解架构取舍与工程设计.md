@@ -5,7 +5,7 @@ navTitle: AI相关
 
 ### 为什么你的 Multi-Agent 越做越笨？从“信噪比”视角拆解架构取舍与工程设计
 
-![Agent 架构拓扑对比：信噪比与通信复杂度分析](https://saber2pr.top/blog-assets/2026/12/agent-topology-snr.jpg?v=1)
+![Agent 架构拓扑对比：信噪比与通信复杂度分析](https://saber2pr.top/blog-assets/2026/12/agent-topology-snr.jpg.webp?v=1)
 
 随着大模型能力提升，知识越来越多地被内化进模型，单个 Agent 理论上已经能够贯穿需求澄清、方案设计、代码实现到测试诊断的全流程。它天然共享全局上下文，也没有跨智能体交接造成的上下文衰减。
 

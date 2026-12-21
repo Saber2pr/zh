@@ -5,7 +5,7 @@ navTitle: 我的随笔
 
 ### 我们花十几年学着情绪稳定，结果把自己练成了低配版 AI
 
-![](https://saber2pr.top/blog-assets/2026/12/emotion-stable-ai/header.png?v=1)
+![](https://saber2pr.top/blog-assets/2026/12/emotion-stable-ai/header.png.webp?v=1)
 
 前两天在手机备忘录里翻到三年前的一段话，错别字没改，标点也乱打，通篇都在抱怨一件事卡了三天。读完没觉得丢人，反而松了口气。至少那会儿，我知道自己为什么烦。
 
