@@ -7,7 +7,7 @@ rss: false
 
 ### wiki-builder
 
-![wiki-builder](https://saber2pr.top/blog-assets/2026/12/works/wiki-builder.png?v=1)
+![wiki-builder](https://saber2pr.top/blog-assets/2026/12/works/wiki-builder.png.webp?v=1)
 
 这个博客本身就是由 wiki-builder 生成的。写文章时只维护 Markdown，目录自然长成侧边栏；推送后，GitHub Actions 把内容构建成可以直接部署的静态 HTML。
 

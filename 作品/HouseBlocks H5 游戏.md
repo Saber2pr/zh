@@ -7,7 +7,7 @@ rss: false
 
 ### HouseBlocks H5 游戏
 
-![HouseBlocks H5 游戏](https://saber2pr.top/blog-assets/2026/12/works/houseblocks.jpg?v=1)
+![HouseBlocks H5 游戏](https://saber2pr.top/blog-assets/2026/12/works/houseblocks.jpg.webp?v=1)
 
 屏幕上方吊着一栋小房子。点一下，绳子松开，房子靠物理引擎落下；接到下面的建筑后，场景向下移动，新的落点又空出来。目标很直接，把它一层层叠高。
 
