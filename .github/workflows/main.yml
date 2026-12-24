@@ -40,61 +40,6 @@ jobs:
           buttomlinksUri: https://saber2pr.top/zh/links.json?ts=1301
           headHtml: |
             <meta name="indi-site-verification" content="73b4945db1e473fb89f5ddbadd35d0d6">
-            <link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif">
-            <style>
-              #youmu-enter-welcome {
-                position: fixed;
-                inset: 0;
-                z-index: 2147483647;
-                visibility: hidden;
-                opacity: 0;
-                background: #0b0a0d url("https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif") center center / cover no-repeat;
-                pointer-events: none !important;
-              }
-              #youmu-enter-welcome.is-active {
-                visibility: visible;
-                animation: youmu-enter-welcome-fade 3.8s ease-out forwards;
-              }
-              @keyframes youmu-enter-welcome-fade {
-                0%, 84% {
-                  opacity: 1;
-                }
-                100% {
-                  opacity: 0;
-                  visibility: hidden;
-                }
-              }
-              @media (prefers-reduced-motion: reduce) {
-                #youmu-enter-welcome {
-                  display: none;
-                }
-              }
-            </style>
-            <script>
-              (() => {
-                if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-                const overlayId = "youmu-enter-welcome";
-                const image = new Image();
-                const showWelcome = () => {
-                  const mount = () => {
-                    if (document.getElementById(overlayId)) return;
-                    const overlay = document.createElement("div");
-                    overlay.id = overlayId;
-                    overlay.setAttribute("aria-hidden", "true");
-                    document.body.appendChild(overlay);
-                    requestAnimationFrame(() => overlay.classList.add("is-active"));
-                    overlay.addEventListener("animationend", () => overlay.remove(), { once: true });
-                  };
-                  if (document.body) {
-                    mount();
-                  } else {
-                    document.addEventListener("DOMContentLoaded", mount, { once: true });
-                  }
-                };
-                image.addEventListener("load", showWelcome, { once: true });
-                image.src = "https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif";
-              })();
-            </script>
           giscusConfig: |
             {"repo":"Saber2pr/zh","repoId":"R_kgDOLX-bCA","category":"Announcements","categoryId":"DIC_kwDOLX-bCM4DNWZb","mapping":"pathname","strict":"0","reactionsEnabled":"1","emitMetadata":"0","inputPosition":"bottom","theme":"preferred_color_scheme","lang":"zh-CN","loading":"lazy"}
           showRecentList: true
