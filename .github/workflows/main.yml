@@ -40,7 +40,7 @@ jobs:
           buttomlinksUri: https://saber2pr.top/zh/links.json?ts=1301
           headHtml: |
             <meta name="indi-site-verification" content="73b4945db1e473fb89f5ddbadd35d0d6">
-            <link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif.webp">
+            <link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif">
             <style>
               #youmu-enter-welcome {
                 position: fixed;
@@ -48,7 +48,7 @@ jobs:
                 z-index: 2147483647;
                 visibility: hidden;
                 opacity: 0;
-                background: #0b0a0d url("https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif.webp") center center / cover no-repeat;
+                background: #0b0a0d url("https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif") center center / cover no-repeat;
                 pointer-events: none !important;
               }
               #youmu-enter-welcome.is-active {
@@ -92,7 +92,7 @@ jobs:
                   }
                 };
                 image.addEventListener("load", showWelcome, { once: true });
-                image.src = "https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif.webp";
+                image.src = "https://cdn.jsdelivr.net/gh/saber2pr/blog-assets@HEAD/2026/12/youmu-enter.gif";
               })();
             </script>
           giscusConfig: |
