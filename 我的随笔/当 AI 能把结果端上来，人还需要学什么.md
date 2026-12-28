@@ -6,7 +6,7 @@ order: 10
 
 ### 当 AI 能把结果端上来，人还需要学什么
 
-![当 AI 能把结果端上来，人还需要学什么](https://saber2pr.top/blog-assets/2026/12/ai-producer-consumer/header.jpg?v=1)
+![当 AI 能把结果端上来，人还需要学什么](https://saber2pr.top/blog-assets/2026/12/ai-producer-consumer/header.jpg.webp?v=1)
 
 打开编辑器，把需求交给 AI，等一会儿，代码、方案甚至一篇文章就已经摆在面前。这个变化很直接：过去我们要花很多时间学习“它是怎么做出来的”，现在越来越多的时候，只需要告诉 AI“我要什么”，然后直接检查成品。
 
